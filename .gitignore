@@ -1,0 +1,21 @@
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+frontend/node_modules/
+frontend/dist/
+staticfiles/
+*.sqlite3
+.vscode/
+# Android / Gradle generated files
+**/.gradle/
+**/local.properties
+
+# Firebase cache
+frontend/.firebase/
+# Generated Capacitor assets
+frontend/android/app/src/main/assets/public/
+frontend/android/app/src/main/assets/capacitor.config.json
+frontend/android/app/src/main/assets/capacitor.plugins.json
