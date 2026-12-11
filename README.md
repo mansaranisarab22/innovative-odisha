@@ -1,6 +1,6 @@
-# SIH Artisan Marketplace
+# INNOVATIVE Odisha Artisan Marketplace
 
-A full-stack marketplace platform connecting local artisans with buyers, built for **Smart India Hackathon (SIH)**. The platform uses a Django backend with a smart clustering engine to match artisans with relevant buyers, plus AI-powered product listing generation, paired with a React frontend for a modern, responsive user experience.
+A full-stack marketplace platform connecting local artisans with buyers, built for **INNOVATIVE Odisha**. The platform uses a Django backend with a smart clustering engine to match artisans with relevant buyers, plus AI-powered product listing generation, paired with a React frontend for a modern, responsive user experience.
 
 ## Features
 
