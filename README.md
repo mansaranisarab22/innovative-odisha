@@ -97,15 +97,14 @@ Get a free Gemini API key from [Google AI Studio](https://aistudio.google.com/ap
 
 ## Contributing
 
-This project was built as part of Smart India Hackathon (SIH). Contributions and suggestions are welcome via issues or pull requests.
+This project was built as part of Innovative Odisha. Contributions and suggestions are welcome via issues or pull requests.
 
 ## Team Members
-1. Subham Pattnaik
-2. Jayaprakash Nayak
-3. Anuradha Gajendra
-4. Mansa Rani Sarab
-5. Pritipragnya Singh
-6. Omm Aditya Khadanga
+1.Mansa Rani Sarab 
+2.Anuradha Gajendra
+3.Ayesha Abhipsa 
+4.Ankita Rout
+5.Subhalaxmi Sahoo
 
 ## License
 
