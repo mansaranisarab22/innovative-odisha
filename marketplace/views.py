@@ -19,7 +19,7 @@ from rest_framework.permissions import IsAuthenticated, AllowAny
 from rest_framework.response import Response
 
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
-MODEL = "gemini-1.5-flash"
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
 
 
 # ============================================================
@@ -262,15 +262,23 @@ def cluster(request):
                 status=400
             )
 
+        is_demo = False
+
         if artisans:
             pool = artisans
         else:
-            pool = db_artisans_to_dicts()
+            wanted = order["productType"].lower()
+            pool = [
+                a for a in db_artisans_to_dicts()
+                if a["productType"].lower() == wanted
+            ]
 
             if not pool:
                 pool = SAMPLE_ARTISANS
+                is_demo = True
 
         result = form_cluster(order, pool)
+        result["demoData"] = is_demo
 
         return JsonResponse(result)
 
@@ -427,7 +435,8 @@ def voice_catalog(request):
         body = json.loads(request.body)
 
         audio_base64 = body.get("audioBase64")
-        media_type = body.get("mediaType")
+        # Browsers send e.g. "audio/webm;codecs=opus"; keep only the type.
+        media_type = (body.get("mediaType") or "").split(";")[0]
 
         if not audio_base64 or not media_type:
             return JsonResponse(
@@ -488,6 +497,7 @@ If the transcript has very little product information, still produce a reasonabl
         )
 
         if response.status_code != 200:
+            print("Gemini error:", response.status_code, response.text)
             return JsonResponse(
                 {
                     "error": "AI service error",

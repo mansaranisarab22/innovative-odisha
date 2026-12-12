@@ -1,6 +1,6 @@
-# INNOVATE Odisha Artisan Marketplace
+# INNOVATIVE Odisha Artisan Marketplace
 
-A full-stack marketplace platform connecting local artisans with buyers, built for **INNOVATE Odisha**. The platform uses a Django backend with a smart clustering engine to match artisans with relevant buyers, plus AI-powered product listing generation, paired with a React frontend for a modern, responsive user experience.
+A full-stack marketplace platform connecting local artisans with buyers, built for **INNOVATIVE Odisha**. The platform uses a Django backend with a smart clustering engine to match artisans with relevant buyers, plus AI-powered product listing generation, paired with a React frontend for a modern, responsive user experience.
 
 ## Features
 
@@ -24,7 +24,7 @@ A full-stack marketplace platform connecting local artisans with buyers, built f
 ## Project Structure
 
 ```
-innovate-odisha/
+SIH-Artisan-Marketplace/
 ├── config/            # Django project settings
 ├── marketplace/        # Core Django app (models, views, clustering engine)
 ├── frontend/           # React + Vite frontend
@@ -38,8 +38,8 @@ innovate-odisha/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/mansaranisarab22/innovative-odisha.git
-   cd innovative-odisha
+   git clone https://github.com/anuradhagajendra2023-crypto/SIH-Artisan-Marketplace.git
+   cd SIH-Artisan-Marketplace
    ```
 
 2. Create and activate a virtual environment:
@@ -97,19 +97,15 @@ Get a free Gemini API key from [Google AI Studio](https://aistudio.google.com/ap
 
 ## Contributing
 
-This project was built as part of Innovate Odisha. Contributions and suggestions are welcome via issues or pull requests.
+This project was built as part of Smart India Hackathon (SIH). Contributions and suggestions are welcome via issues or pull requests.
 
 ## Team Members
-
-1. Mansa Rani Sarab
-
-2. Anuradha Gajendra
-
-3. Ayesha Avipsa
-
-4. Ankita Rout
-
-5. Subhalaxmi Sahoo
+1. Subham Pattnaik
+2. Jayaprakash Nayak
+3. Anuradha Gajendra
+4. Mansa Rani Sarab
+5. Pritipragnya Singh
+6. Omm Aditya Khadanga
 
 ## License
 

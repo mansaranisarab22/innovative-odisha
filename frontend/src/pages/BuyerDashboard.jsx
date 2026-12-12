@@ -30,6 +30,14 @@ const PRODUCT_TYPES = [
   "Gond art"
 ];
 
+const DELIVERY_CITIES = {
+  Bhubaneswar: { lat: 20.2961, lng: 85.8245 },
+  Cuttack: { lat: 20.4625, lng: 85.883 },
+  Puri: { lat: 19.8135, lng: 85.8312 },
+  Sambalpur: { lat: 21.4669, lng: 83.9812 },
+  Berhampur: { lat: 19.315, lng: 84.7941 },
+};
+
 const ZeroCommissionBadge = ({ style }) => (
   <div
     style={{
@@ -59,6 +67,7 @@ const BuyerDashboard = () => {
   const [clusterResult, setClusterResult] = useState(null);
   const [clusterLoading, setClusterLoading] = useState(false);
   const [clusterError, setClusterError] = useState(null);
+  const [deliveryCity, setDeliveryCity] = useState("Bhubaneswar");
 
   const handleFormCluster = async (e) => {
     e.preventDefault();
@@ -77,6 +86,7 @@ const BuyerDashboard = () => {
           productType: productType.trim(),
           quantityNeeded: Number(quantityNeeded),
           unitPriceInr: unitPriceInr ? Number(unitPriceInr) : 0,
+          buyerLocation: DELIVERY_CITIES[deliveryCity],
         },
       });
       setClusterResult(data);
@@ -390,7 +400,10 @@ const BuyerDashboard = () => {
                 <select
                   id="product-type"
                   value={productType}
-                  onChange={(e) => setProductType(e.target.value)}
+                  onChange={(e) => {
+                    setProductType(e.target.value);
+                    setClusterResult(null);
+                  }}
                   className="select-input"
                 >
                   <option value="" disabled>
@@ -400,6 +413,23 @@ const BuyerDashboard = () => {
                     <option key={type} value={type}>
                       {type}
                     </option>
+                  ))}
+                </select>
+              </div>
+
+              <div className="field-block">
+                <label className="field-block-label" htmlFor="delivery-city">Delivery city</label>
+                <select
+                  id="delivery-city"
+                  value={deliveryCity}
+                  onChange={(e) => {
+                    setDeliveryCity(e.target.value);
+                    setClusterResult(null);
+                  }}
+                  className="select-input"
+                >
+                  {Object.keys(DELIVERY_CITIES).map((city) => (
+                    <option key={city} value={city}>{city}</option>
                   ))}
                 </select>
               </div>
@@ -456,6 +486,10 @@ const BuyerDashboard = () => {
                       : clusterResult.reason}
                   </p>
                 </div>
+
+                {clusterResult.demoData && clusterResult.allocation?.length > 0 && (
+                  <p style={{ fontSize: 12, color: "#92400e" }}>Sample artisans shown for demonstration.</p>
+                )}
 
                 {clusterResult.allocation?.map((a) => (
                   <div key={a.artisanId} className="list-item">
