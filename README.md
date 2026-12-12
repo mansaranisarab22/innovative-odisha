@@ -105,7 +105,7 @@ This project was built as part of Innovative Odisha. Contributions and suggestio
 
 2. Anuradha Gajendra
 
-3. Ayesha Abhipsa
+3. Ayesha Avipsa
 
 4. Ankita Rout
 
