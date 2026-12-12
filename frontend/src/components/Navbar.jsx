@@ -21,7 +21,7 @@ const Navbar = ({ activeTab }) => {
       {/* Upper Line Announcement Bar */}
       <div className="announcement-bar">
         <div className="announcement-content">
-          <span>✦ SMART INDIA HACKATHON 2026 EDITION — DIRECT FROM INDIAN ARTISAN CLUSTERS ✦</span>
+          <span>✦ DIRECT TO INDIAN ARTISAN CLUSTERS ✦</span>
           <button
             type="button"
             className="topbar-support-btn"
