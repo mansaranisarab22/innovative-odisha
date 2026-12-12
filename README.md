@@ -24,7 +24,7 @@ A full-stack marketplace platform connecting local artisans with buyers, built f
 ## Project Structure
 
 ```
-SIH-Artisan-Marketplace/
+innovative-odisha/
 ├── config/            # Django project settings
 ├── marketplace/        # Core Django app (models, views, clustering engine)
 ├── frontend/           # React + Vite frontend
@@ -38,8 +38,8 @@ SIH-Artisan-Marketplace/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/anuradhagajendra2023-crypto/SIH-Artisan-Marketplace.git
-   cd SIH-Artisan-Marketplace
+   git clone https://github.com/mansaranisarab22/innovative-odisha.git
+   cd innovative-odisha
    ```
 
 2. Create and activate a virtual environment:
