@@ -1,6 +1,6 @@
-# INNOVATIVE Odisha Artisan Marketplace
+# INNOVATE Odisha Artisan Marketplace
 
-A full-stack marketplace platform connecting local artisans with buyers, built for **INNOVATIVE Odisha**. The platform uses a Django backend with a smart clustering engine to match artisans with relevant buyers, plus AI-powered product listing generation, paired with a React frontend for a modern, responsive user experience.
+A full-stack marketplace platform connecting local artisans with buyers, built for **INNOVATE Odisha**. The platform uses a Django backend with a smart clustering engine to match artisans with relevant buyers, plus AI-powered product listing generation, paired with a React frontend for a modern, responsive user experience.
 
 ## Features
 
@@ -24,7 +24,7 @@ A full-stack marketplace platform connecting local artisans with buyers, built f
 ## Project Structure
 
 ```
-innovative-odisha/
+innovate-odisha/
 ├── config/            # Django project settings
 ├── marketplace/        # Core Django app (models, views, clustering engine)
 ├── frontend/           # React + Vite frontend
@@ -97,7 +97,7 @@ Get a free Gemini API key from [Google AI Studio](https://aistudio.google.com/ap
 
 ## Contributing
 
-This project was built as part of Innovative Odisha. Contributions and suggestions are welcome via issues or pull requests.
+This project was built as part of Innovate Odisha. Contributions and suggestions are welcome via issues or pull requests.
 
 ## Team Members
 
